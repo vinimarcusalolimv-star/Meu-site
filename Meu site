@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImagemPro - Transformação Visual Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0" id="vanta-bg"></div>
+        <div class="relative z-10 text-center px-4 max-w-6xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">Transforme Suas Imagens em Vendas</h1>
+            <p class="text-xl md:text-2xl text-white mb-8">Fotógrafos profissionais cobram R$1000, nós transformamos suas imagens por apenas R$45!</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#services" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition duration-300 transform hover:scale-105">
+                    Conhecer Serviços
+                </a>
+                <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full text-lg font-semibold transition duration-300 transform hover:scale-105">
+                    Solicitar Orçamento
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Por que escolher a ImagemPro?</h2>
+                <p class="text-xl text-gray-600">Transformamos imagens comuns em fotos profissionais que vendem</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 rounded-xl bg-blue-50">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="dollar-sign" class="text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Economia de 95%</h3>
+                    <p class="text-gray-600">Mesma qualidade profissional por apenas R$45 em vez de R$1000</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-xl bg-green-50">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="clock" class="text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Entrega Rápida</h3>
+                    <p class="text-gray-600">Processo ágil com resultados em até 24 horas</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-xl bg-purple-50">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="award" class="text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Qualidade Garantida</h3>
+                    <p class="text-gray-600">Resultados profissionais que impressionam clientes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nossos Serviços</h2>
+                <p class="text-xl text-gray-600">Especializados em transformar imagens para diversos negócios</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="http://static.photos/automotive/640x360/1" alt="Carros" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3">Lojas de Automóveis</h3>
+                        <p class="text-gray-600 mb-4">Fotos profissionais que valorizam veículos e aumentam vendas</p>
+                        <span class="text-2xl font-bold text-blue-600">R$45/imagem</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="http://static.photos/food/640x360/2" alt="Alimentos" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3">Lanches e Hamburgers</h3>
+                        <p class="text-gray-600 mb-4">Imagens apetitosas que fazem clientes salivarem</p>
+                        <span class="text-2xl font-bold text-blue-600">R$45/imagem</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <img src="http://static.photos/retail/640x360/3" alt="Produtos" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3">Diversos Negócios</h3>
+                        <p class="text-gray-600 mb-4">Transformamos imagens para qualquer tipo de comércio</p>
+                        <span class="text-2xl font-bold text-blue-600">R$45/imagem</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Transformação Visual</h2>
+                <p class="text-xl text-gray-600">Veja a diferença que uma imagem profissional faz</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="text-center">
+                    <h3 class="text-2xl font-semibold mb-4 text-red-600">Antes</h3>
+                    <img src="http://static.photos/food/640x360/4" alt="Antes" class="rounded-xl shadow-lg mx-auto">
+                    <p class="text-gray-600 mt-4">Imagem comum, sem apelo visual</p>
+                </div>
+                
+                <div class="text-center">
+                    <h3 class="text-2xl font-semibold mb-4 text-green-600">Depois</h3>
+                    <img src="http://static.photos/food/640x360/5" alt="Depois" class="rounded-xl shadow-lg mx-auto">
+                    <p class="text-gray-600 mt-4">Mesma imagem, transformada profissionalmente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-blue-600 text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">O que nossos clientes dizem</h2>
+                <p class="text-xl opacity-90">Resultados reais que falam por si</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-blue-700 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-white"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Carlos Silva</h4>
+                            <p class="text-blue-200">Concessionária</p>
+                        </div>
+                    </div>
+                    <p class="text-blue-100">"As fotos dos carros ficaram incríveis! As vendas aumentaram 40% depois que melhoramos as imagens."</p>
+                </div>
+                
+                <div class="bg-blue-700 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-white"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Ana Costa</h4>
+                            <p class="text-blue-200">Hamburgueria</p>
+                        </div>
+                    </div>
+                    <p class="text-blue-100">"Meus lanches nunca pareceram tão gostosos! As entregas aumentaram significativamente."</p>
+                </div>
+                
+                <div class="bg-blue-700 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                            <i data-feather="user" class="text-white"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Roberto Alves</h4>
+                            <p class="text-blue-200">Loja de Roupas</p>
+                        </div>
+                    </div>
+                    <p class="text-blue-100">"As imagens profissionais fizeram toda diferença no e-commerce. Vale cada centavo!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Pronto para transformar suas imagens?</h2>
+            <p class="text-xl mb-8">Por apenas R$45 por imagem, você obtém qualidade profissional que vai impulsionar suas vendas</p>
+            
+            <div class="bg-white rounded-xl p-8 text-gray-800 max-w-2xl mx-auto">
+                <h3 class="text-2xl font-semibold mb-6">Solicite seu orçamento</h3>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Seu nome" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    <input type="email" placeholder="Seu email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    <input type="tel" placeholder="Seu WhatsApp" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    <textarea placeholder="Conte-nos sobre suas necessidades" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent h-24"></textarea>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg font-semibold transition duration-300">
+                        Enviar Solicitação
+                    </button>
+                </form>
+            </div>
+            
+            <div class="mt-12">
+                <p class="text-lg">📞 <strong>WhatsApp:</strong> (11) 99999-9999</p>
+                <p class="text-lg">📧 <strong>Email:</strong> contato@imagempro.com.br</p>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        // Initialize Vanta.js background
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x3b82f6,
+            backgroundColor: 0x111827
+        });
+    </script>
+</body>
+</html>
