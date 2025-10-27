@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft Pro - Criação de Sites Profissionais</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+        <!-- Hero Section -->
+        <section id="vanta-bg" class="relative py-20 text-white">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+            <div class="container mx-auto px-6 relative z-10 text-center">
+                <h1 class="text-5xl font-bold mb-6">Seu Negócio Merece um Site Incrível</h1>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">Criamos sites profissionais que vendem e impressionam seus clientes</p>
+                <div class="space-x-4">
+                    <a href="#contato" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-lg font-medium inline-block transition duration-300">Solicitar Orçamento</a>
+                    <a href="#servicos" class="bg-white hover:bg-gray-100 text-indigo-600 px-8 py-3 rounded-lg font-medium inline-block transition duration-300">Nossos Serviços</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="p-6 rounded-lg shadow-lg">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="code" class="w-12 h-12 mx-auto"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">+150</h3>
+                        <p class="text-gray-600">Sites Desenvolvidos</p>
+                    </div>
+                    <div class="p-6 rounded-lg shadow-lg">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="users" class="w-12 h-12 mx-auto"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">+90%</h3>
+                        <p class="text-gray-600">Clientes Satisfeitos</p>
+                    </div>
+                    <div class="p-6 rounded-lg shadow-lg">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="clock" class="w-12 h-12 mx-auto"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">7 Dias</h3>
+                        <p class="text-gray-600">Entrega Rápida</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Nossos Serviços</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="globe" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Site Institucional</h3>
+                        <p class="text-gray-600 mb-4">Apresente sua empresa com um site profissional que transmite credibilidade e atrai mais clientes.</p>
+                        <div class="text-indigo-600 font-medium">A partir de R$ 899,90</div>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="shopping-cart" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Loja Virtual</h3>
+                        <p class="text-gray-600 mb-4">Venda seus produtos online 24/7 com uma loja virtual completa e integrada com meios de pagamento.</p>
+                        <div class="text-indigo-600 font-medium">A partir de R$ 1.499,90</div>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="text-indigo-600 mb-4">
+                            <i data-feather="smartphone" class="w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Sistemas Personalizados</h3>
+                        <p class="text-gray-600 mb-4">Desenvolvemos sistemas sob medida para automatizar processos e aumentar sua produtividade.</p>
+                        <div class="text-indigo-600 font-medium">Sob consulta</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">O Que Nossos Clientes Dizem</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 mr-2">
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">"O site que criaram superou todas as minhas expectativas. Meu negócio cresceu 40% em 3 meses!"</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center mr-3">
+                                <i data-feather="user" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Carlos Silva</h4>
+                                <p class="text-sm text-gray-500">Restaurante Sabor Caseiro</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 mr-2">
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">"Atendimento excelente e o site ficou perfeito! Fizeram exatamente o que eu precisava."</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center mr-3">
+                                <i data-feather="user" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Ana Paula</h4>
+                                <p class="text-sm text-gray-500">Clínica Estética Bella</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-400 mr-2">
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                                <i data-feather="star" class="w-5 h-5 fill-current"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-4">"Profissionalismo e qualidade incomparáveis. Recomendo para qualquer empresário que queira um site de alto nível."</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-indigo-100 flex items-center justify-center mr-3">
+                                <i data-feather="user" class="text-indigo-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Roberto Almeida</h4>
+                                <p class="text-sm text-gray-500">Consultor Financeiro</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="py-16 bg-indigo-600 text-white">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <h2 class="text-3xl font-bold text-center mb-12">Vamos Conversar Sobre Seu Projeto</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-xl font-bold mb-4">Informações de Contato</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i data-feather="phone" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium">Telefone/WhatsApp</p>
+                                        <p class="text-indigo-100">(62) 99605-9124</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="mail" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium">Email</p>
+                                        <p class="text-indigo-100">vinimarcusalolimv@gmail.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i data-feather="clock" class="mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium">Horário de Atendimento</p>
+                                        <p class="text-indigo-100">Seg-Sex: 9h às 18h</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <form class="space-y-4">
+                                <div>
+                                    <label for="name" class="block mb-1">Seu Nome</label>
+                                    <input type="text" id="name" class="w-full px-4 py-2 rounded-lg bg-indigo-700 border border-indigo-500 focus:outline-none focus:ring-2 focus:ring-white">
+                                </div>
+                                <div>
+                                    <label for="email" class="block mb-1">Seu Email</label>
+                                    <input type="email" id="email" class="w-full px-4 py-2 rounded-lg bg-indigo-700 border border-indigo-500 focus:outline-none focus:ring-2 focus:ring-white">
+                                </div>
+                                <div>
+                                    <label for="message" class="block mb-1">Sua Mensagem</label>
+                                    <textarea id="message" rows="4" class="w-full px-4 py-2 rounded-lg bg-indigo-700 border border-indigo-500 focus:outline-none focus:ring-2 focus:ring-white"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-white text-indigo-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition duration-300">Enviar Mensagem</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        VANTA.NET({
+            el: "#vanta-bg",
+            color: 0x5b6ee1,
+            backgroundColor: 0x111827,
+            points: 10.00,
+            maxDistance: 22.00,
+            spacing: 17.00
+        });
+    </script>
+</body>
+</html>
